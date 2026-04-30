@@ -1,0 +1,122 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 6rem;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.helloContainer {
+  text-align: center;
+  background: white;
+  padding: 4rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  max-width: 600px;
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.helloTitle {
+  font-size: 4rem;
+  font-weight: 900;
+  margin: 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: slideIn 1s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.helloText {
+  font-size: 1.25rem;
+  color: #333;
+  margin: 1.5rem 0;
+  font-weight: 500;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #666;
+  margin: 1rem 0 2rem 0;
+  font-style: italic;
+}
+
+.menuButtons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.menuButton {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.menuButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.menuButton:active {
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .main {
+    padding: 2rem;
+  }
+
+  .helloContainer {
+    padding: 2rem;
+  }
+
+  .helloTitle {
+    font-size: 2.5rem;
+  }
+
+  .helloText {
+    font-size: 1rem;
+  }
+
+  .menuButtons {
+    flex-direction: column;
+  }
+
+  .menuButton {
+    width: 100%;
+    text-align: center;
+  }
+}
